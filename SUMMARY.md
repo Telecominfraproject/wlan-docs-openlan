@@ -3,6 +3,7 @@
 * [Welcome](README.md)
 * [OpenLAN Certified and PKI](openlan-pki.md)
 * [Events 2027](events.md)
+* [Submit a feature](submit-a-feature.md)
 
 ## Membership
 

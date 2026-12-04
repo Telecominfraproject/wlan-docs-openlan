@@ -16,4 +16,6 @@ OpenLAN Gateway is a proof of concept (PoC) led by the community. It has two tra
 
 **Source code:** [github.com/Telecominfraproject/olg-ucentral-client](https://github.com/Telecominfraproject/olg-ucentral-client) and [olg-ucentral-schema](https://github.com/Telecominfraproject/olg-ucentral-schema)
 
+**Request a feature:** [New feature in OpenLAN Gateway](https://telecominfraproject.atlassian.net/secure/CreateIssue.jspa?issuetype=10004&pid=10112)
+
 {% include "../.gitbook/includes/join-wba.md" %}

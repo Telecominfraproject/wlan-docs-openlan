@@ -20,4 +20,6 @@ OpenLAN Switching is disaggregated Ethernet switching on whitebox and merchant-s
 
 **Source code:** [github.com/Telecominfraproject/ols-ucentral-client](https://github.com/Telecominfraproject/ols-ucentral-client) and [ols-ucentral-schema](https://github.com/Telecominfraproject/ols-ucentral-schema)
 
+**Request a feature:** [New feature in OpenLAN Switching](https://telecominfraproject.atlassian.net/secure/CreateIssue.jspa?issuetype=10004&pid=10045)
+
 {% include "../.gitbook/includes/join-wba.md" %}
