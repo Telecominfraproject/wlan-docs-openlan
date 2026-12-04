@@ -27,6 +27,6 @@ Nothing changes. Calls stay on the current TIP Zoom links. Logins, tools and the
 
 ## Questions
 
-Email [openlan@wballiance.com](mailto:openlan@wballiance.com).
+Email [openlan-info@wballiance.com](mailto:openlan-info@wballiance.com).
 
 {% include "../.gitbook/includes/join-wba.md" %}

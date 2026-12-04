@@ -23,7 +23,7 @@ OpenLAN is open source, but the shared work behind it is not free. Membership pa
 
 1. Pick a [membership type](https://wballiance.com/join-us/type-of-membership/).
 2. [Apply online](https://wballiance.com/online-application/).
-3. Email [openlan@wballiance.com](mailto:openlan@wballiance.com). We add your team to the calls and tools.
+3. Email [openlan-info@wballiance.com](mailto:openlan-info@wballiance.com). We add your team to the calls and tools.
 
 ## Already using OpenLAN?
 

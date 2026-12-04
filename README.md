@@ -26,14 +26,14 @@ Open-source Wi-Fi, switching and gateway software that runs on any vendor's hard
 **OpenLAN is now part of the Wireless Broadband Alliance (WBA).** From January 1, 2027 OpenLAN runs as a WBA Working Group. [Read the announcement](news/openlan-joins-wba.md) · [What changes](news/moving-to-wba.md) · [Apply by December 11](https://wballiance.com/online-application/)
 {% endhint %}
 
-## OpenLAN Compliant: vendor portability
+## OpenLAN Certified: vendor portability
 
-An OpenLAN Compliant device works with any OpenLAN cloud. It needs two things:
+Anyone using OpenLAN **must** support two things:
 
-* A birth certificate from the **OpenLAN PKI Root CA**, added in the factory.
-* Management over **uCentral**, the open interface used by every OpenLAN project.
+* The **OpenLAN PKI Root CA**: every device carries a birth certificate from it, added in the factory.
+* **uCentral**: the open management interface used by every OpenLAN project.
 
-Operators mix vendors and change their cloud without replacing devices. [How it works](openlan-pki.md)
+A device that supports both is OpenLAN Certified. It works with any OpenLAN cloud, so operators mix vendors and change their cloud without replacing devices. [How it works](openlan-pki.md)
 
 ## OpenLAN in numbers
 

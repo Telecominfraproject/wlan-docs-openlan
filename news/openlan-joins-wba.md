@@ -35,6 +35,6 @@ See [Moving to WBA: what changes](moving-to-wba.md) for each tool.
 
 OpenLAN started at the Telecom Infra Project (TIP) and moved to WBA in January 2027.
 
-Questions? Email [openlan@wballiance.com](mailto:openlan@wballiance.com).
+Questions? Email [openlan-info@wballiance.com](mailto:openlan-info@wballiance.com).
 
 {% include "../.gitbook/includes/join-wba.md" %}

@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Welcome](README.md)
-* [OpenLAN Compliant and PKI](openlan-pki.md)
+* [OpenLAN Certified and PKI](openlan-pki.md)
 * [Events 2027](events.md)
 
 ## Membership
