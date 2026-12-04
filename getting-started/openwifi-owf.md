@@ -22,4 +22,6 @@ OpenWiFi is open-source access point firmware. It runs on a wide range of hardwa
 
 **Source code:** [github.com/Telecominfraproject/wlan-ap](https://github.com/Telecominfraproject/wlan-ap)
 
+**Request a feature:** [New feature in OpenWiFi](https://telecominfraproject.atlassian.net/secure/CreateIssue.jspa?issuetype=10004&pid=10000)
+
 {% include "../.gitbook/includes/join-wba.md" %}
