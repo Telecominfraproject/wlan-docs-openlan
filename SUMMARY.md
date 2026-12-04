@@ -1,12 +1,19 @@
 # Table of contents
 
 * [Welcome](README.md)
-* [Join OpenLAN at WBA](join-openlan.md)
+* [OpenLAN Certified and PKI](openlan-pki.md)
 * [Events 2027](events.md)
+
+## Membership
+
+* [Support the community](join-openlan.md)
+* [Join WBA](https://wballiance.com/join-us/type-of-membership/)
+* [Apply online](https://wballiance.com/online-application/)
 
 ## News
 
 * [OpenLAN joins WBA](news/openlan-joins-wba.md)
+* [Moving to WBA: what changes](news/moving-to-wba.md)
 
 ## Getting Started
 

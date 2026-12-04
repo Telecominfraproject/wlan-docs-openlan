@@ -7,5 +7,5 @@ title: Join WBA
 {% hint style="success" %}
 **Get the full picture as a WBA member.** Full release notes, test reports, project group calls, the PKI service and the roadmap are for WBA members.
 
-[Membership types](https://wballiance.com/join-us/type-of-membership/) · [Apply online](https://wballiance.com/online-application/) · [openlan@wballiance.com](mailto:openlan@wballiance.com)
+[Membership types](https://wballiance.com/join-us/type-of-membership/) · [Apply online](https://wballiance.com/online-application/) · [openlan-info@wballiance.com](mailto:openlan-info@wballiance.com)
 {% endhint %}
