@@ -2,13 +2,25 @@
 icon: calendar-circle-user
 ---
 
-# Events
+# Events 2027
 
-OpenLAN events are pivotal in the networking industry as they bring together professionals, experts, and enthusiasts to explore the latest advancements and trends in open networking solutions. These gatherings provide valuable opportunities for learning, collaboration, and innovation through workshops, keynote speeches, and networking sessions, driving progress and development within the field.
+Meet the OpenLAN community in person and online.
 
-| Notable Events  | Date                | Location                  |
-| --------------- | ------------------- | ------------------------- |
-| OpenLAN Summit  | Apr 28th-30th, 2025 | Mountain View, California |
-| OCP EMEA Summit | Apr 29th 2025       | Dublin, Ireland           |
-|                 |                     |                           |
-| FYUZ 2025       | Nov 3 - 5th 2025    | Dublin, Ireland           |
+| Date | Event | Where | Who |
+| --- | --- | --- | --- |
+| Monday, January 4 | First OpenLAN project group call at WBA | Online | WBA members (invite after you join) |
+| January 26 to 28 | Wireless Global Congress APAC | Tokyo, Japan | January 27 and 28 are for WBA members. [Register](https://www.wirelessglobalcongress.com/wgc-apac-2027/) |
+| May 17 to 20 | Wireless Global Congress, OpenLAN and OpenWiFi Summit | Dallas, USA | Open registration |
+| June 28 to July 1 | HITEC | Orlando, USA | Hospitality deployers |
+| October 18 to 21 | Wireless Global Congress, OpenLAN and OpenWiFi Summit | Vienna, Austria | Open registration |
+| November (dates to be confirmed) | Hospitality Optech | Las Vegas, USA | Hospitality and MDU deployers |
+
+## Project group calls
+
+The OpenWiFi, OpenLAN Switching and OpenLAN Gateway calls are for WBA members. [Join](join-openlan.md) to get the invites.
+
+{% hint style="info" %}
+A calendar you can subscribe to is coming soon.
+{% endhint %}
+
+{% include ".gitbook/includes/join-wba.md" %}

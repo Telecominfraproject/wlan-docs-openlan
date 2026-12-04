@@ -1,0 +1,15 @@
+---
+icon: shield-halved
+---
+
+# OpenLAN Gateway (OLG)
+
+<figure><img src="../.gitbook/assets/openlan-olg.png" alt="OpenLAN Gateway" width="120"><figcaption></figcaption></figure>
+
+OpenLAN Gateway is the open WAN gateway for OpenLAN networks. It runs on server appliances and on embedded gateways, and it is managed over the same uCentral interface as OpenWiFi and OpenLAN Switching.
+
+OpenLAN Gateway is a proof of concept (PoC) led by the community. It has two tracks: an embedded gateway and an appliance or server gateway. See [Releases](../releases/README.md) for the first components.
+
+**Source code:** [github.com/Telecominfraproject/olg-ucentral-client](https://github.com/Telecominfraproject/olg-ucentral-client) and [olg-ucentral-schema](https://github.com/Telecominfraproject/olg-ucentral-schema)
+
+{% include "../.gitbook/includes/join-wba.md" %}

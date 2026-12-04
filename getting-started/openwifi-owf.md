@@ -1,26 +1,21 @@
 ---
 icon: wifi
-coverY: 0
-layout:
-  cover:
-    visible: true
-    size: hero
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
-    visible: true
 ---
 
 # OpenWiFi (OWF)
 
-![](<../.gitbook/assets/OpenLAN.org Graphic_OpenWiFi.png>)
+<figure><img src="../.gitbook/assets/openlan-owf.png" alt="OpenWiFi" width="120"><figcaption></figcaption></figure>
 
-The Telecom Infra Project's OpenWiFi is an initiative aimed at democratizing WiFi access by creating a disaggregated WiFi architecture that includes open-source software and hardware solutions. The project enables service providers to deploy, manage, and scale WiFi networks more efficiently, offering interoperability across different devices and manufacturers. By fostering collaboration among industry leaders and developers, OpenWiFi seeks to create a more versatile and cost-effective wireless infrastructure, ultimately benefiting consumers with better connectivity options.
+OpenWiFi is open-source access point firmware. It runs on a wide range of hardware and is managed from the cloud over the open uCentral interface.
 
-Latest Documentation: [https://tip-1.gitbook.io/openwifi](https://tip-1.gitbook.io/openwifi)
+* Certificate-based secure onboarding
+* Central configuration and monitoring
+* Open northbound APIs
+
+**Latest release:** OpenWiFi 5.1.1 (November 2026). See [OpenWiFi 5.x releases](../releases/openwifi-5.md).
+
+**Technical docs:** [tip-1.gitbook.io/openwifi](https://tip-1.gitbook.io/openwifi)
+
+**Source code:** [github.com/Telecominfraproject/wlan-ap](https://github.com/Telecominfraproject/wlan-ap)
+
+{% include "../.gitbook/includes/join-wba.md" %}
