@@ -2,6 +2,12 @@
 icon: circle-info
 ---
 
-# About Us
+# About OpenLAN
 
-OpenLAN is an initiative focused on advancing open and disaggregated network solutions in the telecom industry. It aims to bring together industry experts, solution providers, and stakeholders to collaborate on the development and deployment of cost-effective, innovative network infrastructure. Through community-driven projects and shared knowledge, OpenLAN seeks to accelerate the adoption of open networking standards and practices.
+OpenLAN is a Working Group of the Wireless Broadband Alliance (WBA). It has three project groups: OpenWiFi, OpenLAN Switching and OpenLAN Gateway.
+
+Member companies lead the work. WBA runs the program. The code is open source.
+
+OpenLAN started at the Telecom Infra Project (TIP) and moved to WBA in January 2027.
+
+{% include ".gitbook/includes/join-wba.md" %}
