@@ -1,29 +1,32 @@
 # Table of contents
 
 * [Welcome](README.md)
-* [Events](events.md)
-* [About Us](about-us.md)
+* [Join OpenLAN at WBA](join-openlan.md)
+* [Events 2027](events.md)
+
+## News
+
+* [OpenLAN joins WBA](news/openlan-joins-wba.md)
 
 ## Getting Started
 
+* [About OpenLAN](about-us.md)
 * [OpenWiFi (OWF)](getting-started/openwifi-owf.md)
-* [Open Lan Switching (OLS)](getting-started/open-lan-switching-ols.md)
+* [OpenLAN Switching (OLS)](getting-started/open-lan-switching-ols.md)
+* [OpenLAN Gateway (OLG)](getting-started/openlan-gateway-olg.md)
 
-***
+## Releases
+
+* [Releases](releases/README.md)
+  * [OpenWiFi 5.x](releases/openwifi-5.md)
+  * [OpenWiFi 4.x](releases/openwifi-4.md)
+  * [OpenLAN Switching](releases/openlan-switching.md)
+
+## Learn More
 
 * [Test and Validation](test-and-validation.md)
-
-## Useful Links
-
-* [OpenLAN Roadmap](useful-links/openlan-roadmap.md)
-* [OpenLAN Hardware](useful-links/openlan-hardware.md)
+* [Roadmap 2027](useful-links/openlan-roadmap.md)
+* [Hardware](useful-links/openlan-hardware.md)
 * [Use Cases](useful-links/use-cases.md)
-
-***
-
 * [Articles](articles.md)
 * [Videos](videos.md)
-
-## Current Products/Solutions
-
-* [TIP Exchange](current-products-solutions/tip-exchange.md)
