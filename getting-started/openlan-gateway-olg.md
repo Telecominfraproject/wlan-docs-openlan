@@ -8,7 +8,7 @@ icon: shield-halved
 
 OpenLAN Gateway is the open WAN gateway for OpenLAN networks. It runs on server appliances and on embedded gateways, and it is managed over the same uCentral interface as OpenWiFi and OpenLAN Switching.
 
-OpenLAN Gateway launched in 2026. The community is building it out in 2027.
+OpenLAN Gateway is a proof of concept (PoC) led by the community. It has two tracks: an embedded gateway and an appliance or server gateway. See [Releases](../releases/README.md) for the first components.
 
 **Source code:** [github.com/Telecominfraproject/olg-ucentral-client](https://github.com/Telecominfraproject/olg-ucentral-client) and [olg-ucentral-schema](https://github.com/Telecominfraproject/olg-ucentral-schema)
 
