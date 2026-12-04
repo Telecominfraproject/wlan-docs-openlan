@@ -13,7 +13,7 @@ Meet the OpenLAN community in person and online.
 | May 17 to 20 | Wireless Global Congress, OpenLAN and OpenWiFi Summit | Dallas, USA | Open registration |
 | June 28 to July 1 | HITEC | Orlando, USA | Hospitality deployers |
 | October 18 to 21 | Wireless Global Congress, OpenLAN and OpenWiFi Summit | Vienna, Austria | Open registration |
-| November (dates to be confirmed) | Hospitality Optech | Las Vegas, USA | Hospitality and MDU deployers |
+| October 27 to 29 (to be confirmed) | NMHC OPTECH, the multifamily technology conference | Las Vegas, USA | Multifamily (MDU) owners and operators |
 
 ## Project group calls
 

@@ -23,7 +23,7 @@ layout:
 Open-source Wi-Fi, switching and gateway software that runs on any vendor's hardware.
 
 {% hint style="info" %}
-**OpenLAN is now part of the Wireless Broadband Alliance (WBA).** From January 1, 2027 OpenLAN runs as a WBA Working Group. [Read the announcement](news/openlan-joins-wba.md) · [Apply by December 11](https://wballiance.com/online-application/)
+**OpenLAN is now part of the Wireless Broadband Alliance (WBA).** From January 1, 2027 OpenLAN runs as a WBA Working Group. [Read the announcement](news/openlan-joins-wba.md) · [What changes](news/moving-to-wba.md) · [Apply by December 11](https://wballiance.com/online-application/)
 {% endhint %}
 
 ## OpenLAN in numbers

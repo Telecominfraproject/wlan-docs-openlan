@@ -7,6 +7,7 @@
 ## News
 
 * [OpenLAN joins WBA](news/openlan-joins-wba.md)
+* [Moving to WBA: what changes](news/moving-to-wba.md)
 
 ## Getting Started
 

@@ -31,6 +31,8 @@ The code stays open source. The same community keeps leading it.
 * Each person needs their own login for Jira, Confluence and GitHub. Shared logins will be removed.
 * Watch for the new WBA meeting invites.
 
+See [Moving to WBA: what changes](moving-to-wba.md) for each tool.
+
 OpenLAN started at the Telecom Infra Project (TIP) and moved to WBA in January 2027.
 
 Questions? Email [openlan@wballiance.com](mailto:openlan@wballiance.com).
