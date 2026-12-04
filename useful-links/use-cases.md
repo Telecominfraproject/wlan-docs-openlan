@@ -1,14 +1,16 @@
+---
+icon: building
+---
+
 # Use Cases
 
-## Mobile Offloading
+OpenLAN is deployed in:
 
-{% embed url="https://telecominfraproject.com/tip-openlan-case-study-the-helium-network-leverages-openwifitm-to-accelerate-deployments/" %}
+* **Multi-dwelling units (MDU):** managed Wi-Fi for apartments and student housing.
+* **Hospitality:** hotels and resorts.
+* **Enterprise and campus:** offices, branches and campuses, with OpenWiFi and OpenLAN Switching under one cloud.
+* **Mobile offload:** carrier and community networks that move mobile traffic onto Wi-Fi.
 
-## MDU
+Members share deployment stories and case studies on the WBA Extranet.
 
-
-
-## Hospitality
-
-
-
+{% include "../.gitbook/includes/join-wba.md" %}
