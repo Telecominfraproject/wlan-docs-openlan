@@ -2,12 +2,18 @@
 icon: ethernet
 ---
 
-# Open Lan Switching (OLS)
+# OpenLAN Switching (OLS)
 
-Open LAN Switching is an initiative under the Telecom Infra Project (TIP) aimed at transforming local area network (LAN) infrastructures. It focuses on promoting open-source solutions and interoperable hardware to create more flexible and cost-effective network environments. By leveraging open standards, Open LAN Switching seeks to:
+<figure><img src="../.gitbook/assets/openlan-ols.png" alt="OpenLAN Switching" width="120"><figcaption></figcaption></figure>
 
-* **Enhance Network Interoperability**: Encourage seamless communication between different vendor equipment.
-* **Reduce Costs**: Lower capital expenditures by using commoditized hardware and open software solutions.
-* **Increase Innovation**: Allow more rapid development and deployment of new services and features.
+OpenLAN Switching is disaggregated Ethernet switching on whitebox and merchant-silicon hardware. It uses an open network OS and the same cloud management as OpenWiFi.
 
-Through collaborative effort, Open LAN Switching aims to redefine network paradigms by enabling a wider ecosystem of vendors and solutions in enterprise networking.
+* Cloud provisioning and lifecycle
+* SMB, branch and campus switching
+* Standard management interfaces
+
+**Latest release:** OpenLAN Switching 5.0 (June 2026). OpenLAN Switching 5.1 is in test. See [OpenLAN Switching releases](../releases/openlan-switching.md).
+
+**Source code:** [github.com/Telecominfraproject/ols-ucentral-client](https://github.com/Telecominfraproject/ols-ucentral-client) and [ols-ucentral-schema](https://github.com/Telecominfraproject/ols-ucentral-schema)
+
+{% include "../.gitbook/includes/join-wba.md" %}
