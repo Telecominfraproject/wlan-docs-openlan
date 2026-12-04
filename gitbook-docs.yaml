@@ -8,4 +8,4 @@ site:
       path: openlan
       default: true
       content:
-        directory: ./openlan
+        directory: ./
