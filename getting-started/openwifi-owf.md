@@ -12,6 +12,10 @@ OpenWiFi is open-source access point firmware. It runs on a wide range of hardwa
 * Central configuration and monitoring
 * Open northbound APIs
 
+## Architecture
+
+<figure><img src="../.gitbook/assets/openwifi-architecture.png" alt="OpenWiFi architecture: OpenLAN PKI, cloud controller, uCentral, OpenWiFi firmware on OpenWrt and Linux, access point hardware"><figcaption></figcaption></figure>
+
 **Latest release:** OpenWiFi 5.1.1 (November 2026). See [OpenWiFi 5.x releases](../releases/openwifi-5.md).
 
 **Technical docs:** [tip-1.gitbook.io/openwifi](https://tip-1.gitbook.io/openwifi)
