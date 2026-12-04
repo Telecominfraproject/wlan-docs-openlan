@@ -17,7 +17,7 @@ Meet the OpenLAN community in person and online.
 
 ## Project group calls
 
-The OpenWiFi, OpenLAN Switching and OpenLAN Gateway calls are for WBA members. [Join](join-openlan.md) to get the invites.
+The OpenWiFi, OpenLAN Switching and OpenLAN Gateway calls are for WBA members. [Join WBA](https://wballiance.com/join-us/type-of-membership/) to get the invites.
 
 {% hint style="info" %}
 A calendar you can subscribe to is coming soon.

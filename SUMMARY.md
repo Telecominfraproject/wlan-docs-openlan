@@ -1,8 +1,14 @@
 # Table of contents
 
 * [Welcome](README.md)
-* [Join OpenLAN at WBA](join-openlan.md)
+* [OpenLAN Compliant and PKI](openlan-pki.md)
 * [Events 2027](events.md)
+
+## Membership
+
+* [Support the community](join-openlan.md)
+* [Join WBA](https://wballiance.com/join-us/type-of-membership/)
+* [Apply online](https://wballiance.com/online-application/)
 
 ## News
 

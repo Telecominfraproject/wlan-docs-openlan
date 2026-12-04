@@ -2,9 +2,13 @@
 icon: handshake
 ---
 
-# Join OpenLAN at WBA
+# Support the community
 
 OpenLAN is a Working Group of the Wireless Broadband Alliance (WBA). WBA members run it and decide where it goes next.
+
+## Why membership matters
+
+OpenLAN is open source, but the shared work behind it is not free. Membership pays for the release testing in the OpenLAN lab and the shared tools every company uses, and it helps run the OpenLAN PKI and Cloud Discovery. When your company joins, you keep OpenLAN going for everyone who builds on it.
 
 ## What members get
 
